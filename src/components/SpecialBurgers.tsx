@@ -38,7 +38,8 @@ export default function SpecialBurgers() {
         }}
         className="pointer-events-none absolute top-1/3 -right-20 w-162.5 h-162.5 rounded-full blur-[160px]"
         style={{
-          background: "radial-gradient(circle, rgba(245, 158, 11, 0.08) 0%, rgba(220, 225, 235, 0.04) 50%, transparent 70%)",
+          background:
+            "radial-gradient(circle, rgba(245, 158, 11, 0.08) 0%, rgba(220, 225, 235, 0.04) 50%, transparent 70%)",
         }}
       />
       <motion.div
@@ -54,7 +55,8 @@ export default function SpecialBurgers() {
         }}
         className="pointer-events-none absolute bottom-10 left-10 w-125 h-125 rounded-full blur-[170px]"
         style={{
-          background: "radial-gradient(circle, rgba(220, 225, 235, 0.07) 0%, transparent 70%)",
+          background:
+            "radial-gradient(circle, rgba(220, 225, 235, 0.07) 0%, transparent 70%)",
         }}
       />
 
@@ -76,24 +78,31 @@ export default function SpecialBurgers() {
             initial={{ opacity: 0, y: 28 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.9, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+            transition={{
+              duration: 0.9,
+              delay: 0.08,
+              ease: [0.22, 1, 0.36, 1],
+            }}
             className="text-3xl sm:text-5xl font-extrabold font-display tracking-tight text-white leading-tight"
           >
-            The Signature{" "}
-            <span className="text-transparent bg-clip-text bg-linear-to-r from-amber-300 via-amber-400 to-amber-500">
-              Six.
-            </span>
+            One Signature Experience{" "}
+            <span className="text-transparent bg-clip-text bg-linear-to-r from-amber-300 via-amber-400 to-amber-500"></span>
           </motion.h2>
 
           <motion.p
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.9, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
+            transition={{
+              duration: 0.9,
+              delay: 0.12,
+              ease: [0.22, 1, 0.36, 1],
+            }}
             className="text-sm sm:text-base text-neutral-400 font-light max-w-2xl mx-auto leading-relaxed"
           >
-            Six distinct flavor architectures, each developed to highlight molten
-            fondue submersions, open-flame sears, and slow-simmered house glazes.
+            Discover six distinctive flavor creations, bringing together rich
+            cheese fondues, perfectly flame-seared ingredients, and signature
+            slow-cooked glazes.
           </motion.p>
         </div>
 
@@ -155,7 +164,7 @@ export default function SpecialBurgers() {
 
                   {/* Price Tag Floating Inset */}
                   <div className="absolute top-4 right-4 px-3.5 py-1 rounded-full bg-amber-500 text-black font-mono font-bold text-xs tracking-wider shadow-lg">
-                    ${burger.price.toFixed(2)}
+                    ₹{burger.price}
                   </div>
 
                   {/* Prep Time Inset */}
@@ -214,7 +223,7 @@ export default function SpecialBurgers() {
                         House Price
                       </span>
                       <span className="text-lg font-bold font-mono text-amber-400">
-                        ${burger.price.toFixed(2)}
+                        ₹{burger.price}
                       </span>
                     </div>
 

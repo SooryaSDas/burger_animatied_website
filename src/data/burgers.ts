@@ -1,7 +1,7 @@
 export interface MenuItem {
   id: string;
   name: string;
-  price: number;
+  price: string;
   category: "chicken" | "lamb" | "sides";
   description: string;
   details: string;
@@ -18,7 +18,7 @@ export const SPECIAL_BURGERS: MenuItem[] = [
   {
     id: "chicken-boom",
     name: "Chicken Boom",
-    price: 16.5,
+    price: "249",
     category: "chicken",
     description:
       "Attention, meat lovers and cheese lovers! Dive into this flavorful juicy chicken burger cut and dunked in a cheesy sauce, for that yummy cheesy explosion!",
@@ -36,7 +36,7 @@ export const SPECIAL_BURGERS: MenuItem[] = [
   {
     id: "sriracha-boom",
     name: "Sriracha Boom",
-    price: 17.0,
+    price: "279",
     category: "chicken",
     description:
       "Cheese lover but also a spicy food lover? Gather here and dive into our Sriracha cheese boom that is all things cheese and spice!",
@@ -54,7 +54,7 @@ export const SPECIAL_BURGERS: MenuItem[] = [
   {
     id: "smoked-bbq-chicken",
     name: "Smoked BBQ Chicken",
-    price: 18.0,
+    price: "299",
     category: "chicken",
     description:
       "Our Smoked BBQ Chicken burger is made with our in-house gourmet chicken patty that is grilled and assembled with a generous layering of caramelized onions, smokey barbeque sauce, garden fresh veggies, gherkins and a fried egg.",
@@ -72,7 +72,7 @@ export const SPECIAL_BURGERS: MenuItem[] = [
   {
     id: "mushroom-chicken",
     name: "Mushroom Chicken",
-    price: 17.5,
+    price: "279",
     category: "chicken",
     description:
       "Chicken and mushrooms, a unique yet delicious combination that will have you drooling in no time! Made with our grilled gourmet chicken patty, sauteed shrooms, caramelized onions topped with double cheese and served with a cheesy white sauce on the side.",
@@ -87,11 +87,10 @@ export const SPECIAL_BURGERS: MenuItem[] = [
     badge: "Chef's Cut",
     prepTime: "13-15 mins",
   },
- 
   {
     id: "teriyaki-lamb",
     name: "Teriyaki Lamb",
-    price: 19.5,
+    price: "349",
     category: "lamb",
     description:
       "Our teriyaki burger is just a Japanese twist on the American classic. This one is an absolute crowd favorite! A terrific burger made with fresh in-house grilled and seasoned lamb patties, grilled zucchini and topped with a sunny side egg for the finishing touch.",
@@ -106,10 +105,10 @@ export const SPECIAL_BURGERS: MenuItem[] = [
     badge: "Crowd Favorite",
     prepTime: "15-18 mins",
   },
-   {
+  {
     id: "mexican-chicken-steak",
     name: "Mexican Chicken Steak",
-    price: 18.5,
+    price: "299",
     category: "chicken",
     description:
       "A deliciously crafted burger made with grilled whole chicken breast smothered with a generous layering of chilli garlic sauce and crunchy fresh veggies.",
