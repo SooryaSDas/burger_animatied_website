@@ -37,18 +37,18 @@ interface Ingredient {
   width: number;
 }
 
-const BASE_PRICE = 4; // price of the two buns
+const BASE_PRICE = 20; // price of the two buns
 const MAX_LAYERS = 10; // keeps the stack inside the screen
 
 const INGREDIENTS: Ingredient[] = [
-  { id: "beef", name: "Beef patty", price: 4.5, group: "patty", overlap: -12, width: 98 },
-  { id: "chicken", name: "Chicken patty", price: 4, group: "patty", overlap: -12, width: 98 },
-  { id: "mushroom", name: "Mushroom patty", price: 3.5, group: "patty", overlap: -12, width: 98 },
-  { id: "cheese", name: "Cheese", price: 0.75, group: "topping", overlap: -6, width: 104 },
-  { id: "tomato", name: "Tomato", price: 0.75, group: "topping", overlap: -4, width: 95 },
-  { id: "pickles", name: "Pickles", price: 0.5, group: "topping", overlap: -4, width: 90 },
-  { id: "onion", name: "Onion", price: 0.5, group: "topping", overlap: -4, width: 92 },
-  { id: "lettuce", name: "Lettuce", price: 0.5, group: "topping", overlap: -6, width: 106 },
+  { id: "beef", name: "Beef patty", price: 180, group: "patty", overlap: -12, width: 98 },
+  { id: "chicken", name: "Chicken patty", price: 150, group: "patty", overlap: -12, width: 98 },
+  { id: "mushroom", name: "Mushroom patty", price: 130, group: "patty", overlap: -12, width: 98 },
+  { id: "cheese", name: "Cheese", price: 30, group: "topping", overlap: -6, width: 104 },
+  { id: "tomato", name: "Tomato", price: 20, group: "topping", overlap: -4, width: 95 },
+  { id: "pickles", name: "Pickles", price: 20, group: "topping", overlap: -4, width: 90 },
+  { id: "onion", name: "Onion", price: 15, group: "topping", overlap: -4, width: 92 },
+  { id: "lettuce", name: "Lettuce", price: 15, group: "topping", overlap: -6, width: 106 },
 ];
 
 const IMG = "/images/contents";
@@ -75,138 +75,7 @@ interface Layer {
   kind: IngredientId;
 }
 
-const money = (n: number) => `$${n.toFixed(2)}`;
-/* -------------------------------------------------------------------------- */
-/*  Artwork: every layer is an inline SVG (swap for PNGs if you have them)    */
-/* -------------------------------------------------------------------------- */
-
-const SESAME: [number, number, number][] = [
-  [90, 38, -20],
-  [130, 26, 10],
-  [172, 30, -10],
-  [212, 42, 25],
-  [112, 54, 15],
-  [160, 52, -25],
-  [200, 64, 10],
-  [70, 66, -15],
-  [244, 68, 20],
-];
-const SPECKS: [number, number][] = [
-  [40, 20],
-  [80, 32],
-  [120, 16],
-  [160, 34],
-  [200, 18],
-  [240, 32],
-  [270, 20],
-  [100, 26],
-  [185, 26],
-];
-
-function BunTop() {
-  return (
-    <svg
-      viewBox="0 0 300 112"
-      className="block h-auto w-full"
-      aria-hidden="true"
-    >
-      <defs>
-        <linearGradient id="g-bun" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#f2bb68" />
-          <stop offset="1" stopColor="#c9822f" />
-        </linearGradient>
-      </defs>
-      <path
-        d="M8 104 C8 34 66 4 150 4 C234 4 292 34 292 104 Q292 110 284 110 L16 110 Q8 110 8 104 Z"
-        fill="url(#g-bun)"
-      />
-      <path
-        d="M40 72 C52 42 92 22 150 19"
-        stroke="#fff"
-        strokeOpacity=".28"
-        strokeWidth="6"
-        strokeLinecap="round"
-        fill="none"
-      />
-      {SESAME.map(([x, y, r], i) => (
-        <ellipse
-          key={i}
-          cx={x}
-          cy={y}
-          rx="7"
-          ry="3.5"
-          fill="#fff3d6"
-          transform={`rotate(${r} ${x} ${y})`}
-        />
-      ))}
-    </svg>
-  );
-}
-
-function BunBottom() {
-  return (
-    <svg
-      viewBox="0 0 300 52"
-      className="block h-auto w-full"
-      aria-hidden="true"
-    >
-      <path
-        d="M8 0 H292 V26 Q292 50 262 50 H38 Q8 50 8 26 Z"
-        fill="url(#g-bun)"
-      />
-      <path d="M8 0 H292 V8 H8 Z" fill="#000" fillOpacity=".12" />
-    </svg>
-  );
-}
-
-function Patty({
-  base,
-  dark,
-  light,
-}: {
-  base: string;
-  dark: string;
-  light: string;
-}) {
-  return (
-    <svg
-      viewBox="0 0 300 50"
-      className="block h-auto w-full"
-      aria-hidden="true"
-    >
-      <rect x="8" y="4" width="284" height="42" rx="20" fill={base} />
-      <rect
-        x="20"
-        y="8"
-        width="260"
-        height="10"
-        rx="5"
-        fill={light}
-        fillOpacity=".35"
-      />
-      <rect
-        x="8"
-        y="32"
-        width="284"
-        height="14"
-        rx="7"
-        fill={dark}
-        fillOpacity=".35"
-      />
-      {SPECKS.map(([x, y], i) => (
-        <ellipse
-          key={i}
-          cx={x}
-          cy={y + 6}
-          rx="6"
-          ry="2.6"
-          fill={dark}
-          fillOpacity=".7"
-        />
-      ))}
-    </svg>
-  );
-}
+const money = (n: number) => `₹${n.toFixed(2)}`;
 
 function LayerArt({ kind }: { kind: IngredientId | "top" | "bottom" }) {
   const { src, h } = ART[kind];
@@ -222,10 +91,6 @@ function LayerArt({ kind }: { kind: IngredientId | "top" | "bottom" }) {
     />
   );
 }
-
-/* -------------------------------------------------------------------------- */
-/*  Small UI pieces                                                           */
-/* -------------------------------------------------------------------------- */
 
 function AnimatedPrice({
   value,
@@ -268,7 +133,7 @@ function IngredientCard({
         type="button"
         onClick={onAdd}
         disabled={full}
-        aria-label={`Add ${item.name}, ${money(item.price)}`}
+        aria-label={`Add ₹{item.name}, ${money(item.price)}`}
         className="flex w-full flex-col items-center gap-2 rounded-2xl border border-white/10 bg-white/3 px-3 pb-3 pt-6 text-center transition hover:border-amber-400/50 hover:bg-white/6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-40"
       >
         <div className="flex h-12 w-20 items-center justify-center">
@@ -298,10 +163,6 @@ function IngredientCard({
     </div>
   );
 }
-
-/* -------------------------------------------------------------------------- */
-/*  Section                                                                   */
-/* -------------------------------------------------------------------------- */
 
 export default function BuildYourBurger({
   onAddToCart,

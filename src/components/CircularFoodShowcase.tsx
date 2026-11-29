@@ -342,7 +342,7 @@ export default function CircularFoodShowcase() {
 
               <motion.div {...rise(5)} className="mt-5 flex items-center gap-5">
                 <span className="font-display text-2xl font-bold tabular-nums text-white sm:text-3xl">
-                  ${burger.price.toFixed(2)}
+                  ₹{burger.price}
                 </span>
                 <button
                   type="button"
