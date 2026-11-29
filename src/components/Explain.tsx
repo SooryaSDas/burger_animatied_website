@@ -174,14 +174,14 @@ export default function Explain() {
     <section
       ref={containerRef}
       id="explain"
-      className="relative w-full bg-obsidian text-fog-white z-10 h-[250vh] md:h-[400vh]"
+      className="relative w-full bg-black text-fog-white z-10 h-[250vh] md:h-[400vh]"
     >
       {/*
         Sticky stage = exactly one screen tall, content centered both ways.
         pt-* reserves room for the fixed navbar so the visual is centered
         in the space BELOW it.
       */}
-      <div className="sticky top-0 h-[100vh] h-[100dvh] w-full flex items-center justify-center overflow-hidden bg-obsidian pt-16 pb-4 sm:pt-20 md:pt-24 md:pb-8">
+      <div className="sticky top-0 h-dvh w-full flex items-center justify-center overflow-hidden bg-black pt-16 pb-4 sm:pt-20 md:pt-24 md:pb-8">
         {/*
           Canvas box: keeps the frame's real aspect ratio and is the largest size
           that fits BOTH the screen width and the available height.

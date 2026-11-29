@@ -15,7 +15,6 @@ export default function Home() {
     <main className="relative min-h-screen bg-obsidian text-fog-white overflow-x-clip selection:bg-amber-500/30">
       {/* Sticky Dark Glassmorphic Header */}
       <Navbar />
-
       <Hero />
       <CircularFoodShowcase />
       <TomatoBurgerFeature />
